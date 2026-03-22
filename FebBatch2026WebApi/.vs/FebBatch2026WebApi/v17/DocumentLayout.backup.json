@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\service\\empservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\service\\empservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\repo\\iempservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\repo\\iempservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\service\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\service\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\mapping\\dtomapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\mapping\\dtomapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\repo\\imanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\repo\\imanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\febbatch2026webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\febbatch2026webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\dto\\empdtofetch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\dto\\empdtofetch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\dto\\empdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\dto\\empdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\dto\\managerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\dto\\managerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\models\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\models\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|c:\\users\\finan\\source\\repos\\febbatch2026webapi\\febbatch2026webapi\\migrations\\20260318050612_empmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143F06D0-E43D-4973-96F0-DE606585633C}|FebBatch2026WebApi\\FebBatch2026WebApi.csproj|solutionrelative:febbatch2026webapi\\migrations\\20260318050612_empmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 277,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 807,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DTOMapping.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Mapping\\DTOMapping.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Mapping\\DTOMapping.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Mapping\\DTOMapping.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Mapping\\DTOMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T06:41:32.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpService.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Service\\EmpService.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Service\\EmpService.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Service\\EmpService.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Service\\EmpService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAASwDgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:21:56.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Controllers\\EmployeeController.cs*",
+              "RelativeToolTip": "FebBatch2026WebApi\\Controllers\\EmployeeController.cs*",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwDEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:25:31.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Controllers\\ManagerController.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:26:04.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Service\\ManagerService.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Service\\ManagerService.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Service\\ManagerService.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Service\\ManagerService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T04:57:09.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEmpService.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Repo\\IEmpService.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Repo\\IEmpService.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Repo\\IEmpService.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Repo\\IEmpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:21:38.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Models\\Manager.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Models\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:14:35.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Repo\\IManagerService.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Repo\\IManagerService.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Repo\\IManagerService.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Repo\\IManagerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T04:56:46.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAzwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:11:48.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Program.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:02:49.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FebBatch2026WebApi.csproj",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\FebBatch2026WebApi.csproj",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\FebBatch2026WebApi.csproj",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\FebBatch2026WebApi.csproj",
+              "RelativeToolTip": "FebBatch2026WebApi\\FebBatch2026WebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-18T06:39:49.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmpDTO.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\DTO\\EmpDTO.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\DTO\\EmpDTO.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\DTO\\EmpDTO.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\DTO\\EmpDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T05:29:41.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmpDTOFetch.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\DTO\\EmpDTOFetch.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\DTO\\EmpDTOFetch.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\DTO\\EmpDTOFetch.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\DTO\\EmpDTOFetch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T05:46:42.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Emp.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Models\\Emp.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Models\\Emp.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Models\\Emp.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Models\\Emp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:13:50.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManagerDTO.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\DTO\\ManagerDTO.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\DTO\\ManagerDTO.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\DTO\\ManagerDTO.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\DTO\\ManagerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T05:30:41.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260318050612_EmpManager.cs",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Migrations\\20260318050612_EmpManager.cs",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\Migrations\\20260318050612_EmpManager.cs",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\Migrations\\20260318050612_EmpManager.cs",
+              "RelativeToolTip": "FebBatch2026WebApi\\Migrations\\20260318050612_EmpManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T05:06:13.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "FebBatch2026WebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApi\\FebBatch2026WebApi\\appsettings.json",
+              "RelativeToolTip": "FebBatch2026WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T06:02:51.723Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

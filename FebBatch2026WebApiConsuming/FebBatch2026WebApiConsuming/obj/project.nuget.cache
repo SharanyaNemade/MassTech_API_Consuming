@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "IhwUxJMfkpU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\finan\\source\\repos\\FebBatch2026WebApiConsuming\\FebBatch2026WebApiConsuming\\FebBatch2026WebApiConsuming.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\finan\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
